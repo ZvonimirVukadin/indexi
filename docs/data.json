@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:28:41+00:00",
+ "updated": "2026-12-12T11:01:43+00:00",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -34,7 +34,7 @@
    "symbol": "^SP500TR",
    "name": "S&P 500 TR",
    "note": "S dividendama",
-   "last": 15885.6,
+   "last": 15885.63,
    "date": "2026-12-11",
    "day": 0.28,
    "periods": {
