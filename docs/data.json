@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:01:35+00:00",
+ "updated": "2026-12-18T12:01:52+00:00",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -63,7 +63,7 @@
    "symbol": "^GDAXI",
    "name": "DAX",
    "note": "S dividendama, u EUR",
-   "last": 25347.76,
+   "last": 25347.69,
    "date": "2026-12-18",
    "day": 0.68,
    "periods": {
