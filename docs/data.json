@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:01:28+00:00",
+ "updated": "2026-12-23T12:01:46+00:00",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -63,12 +63,12 @@
    "symbol": "^GDAXI",
    "name": "DAX",
    "note": "S dividendama, u EUR",
-   "last": 26318.58,
+   "last": 26319.18,
    "date": "2026-12-23",
    "day": 2.06,
    "periods": {
     "ytd": {
-     "pct": 7.46,
+     "pct": 7.47,
      "from": "2025-12-30"
     },
     "3y": {
